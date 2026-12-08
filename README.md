@@ -19,7 +19,7 @@ but other COM or anyway to invoke .NET(C#) DLL invoking way can works
 
 ## Requirements
 
-- .NET 11 SDK
+- .NET SDK 11.0.101 or later, which includes the .NET 11.0.1 runtime
 - .NET Framework 4.8.1 targeting pack, for the COM build
 - PowerBuilder 2019 R3 or later for the .NET DLL Importer sample
 
