@@ -5,17 +5,17 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="PDFtoImage" Version="5.4.0" />
+    <PackageVersion Include="PDFtoImage" Version="6.0.0" />
     <PackageVersion Include="SkiaSharp" Version="4.159.0" />
     <PackageVersion Include="SkiaSharp.NativeAssets.Win32" Version="4.159.0" />
     <PackageVersion Include="SkiaSharp.NativeAssets.macOS" Version="4.159.0" />
     <PackageVersion Include="SkiaSharp.NativeAssets.iOS" Version="4.155.0" />
     <PackageVersion Include="SkiaSharp.NativeAssets.MacCatalyst" Version="4.155.0" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.155.0" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" />
     <PackageVersion Include="bblanchon.PDFium.Win32" Version="160.0.8193" />
     <PackageVersion Include="bblanchon.PDFium.macOS" Version="160.0.8193" />
     <PackageVersion Include="bblanchon.PDFium.iOS" Version="159.0.8152" />
-    <PackageVersion Include="bblanchon.PDFium.Linux" Version="159.0.8152" />
+    <PackageVersion Include="bblanchon.PDFium.Linux" Version="160.0.8193" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
   </ItemGroup>
 </Project>
